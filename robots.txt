@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /resort
+Disallow: /villa
+Disallow: /proposal/
+
+Sitemap: https://studio-kaku.com/sitemap.xml
